@@ -1,25 +1,27 @@
 {
   "version": 1,
-  "commit": "1c3bed406f3be47df001bf2300bf6c66e01a0b3b",
+  "commit": "04b891301904db6121cd60b88eeaf14a051025d3",
   "infusion": "6.7.15",
-  "template": "sha256-5d0df485e22746de598044370d5f9e6de9339861e98416e22d8cff8e284d5bf3",
+  "template": "sha256-0200c79f4560c43e792307be040b84a48226d5b21d0301e3da89fba0d2aec5e8",
   "sources": {
     "content/_index.md": "sha256-9d4b5108254c3eea62d99bfaf83e272569950371ce71f5eca8aa9bce18726085",
     "content/page/about.md": "sha256-cc85e2ad063efd6d6ad270936122e610628f2a2561e7a08defc927288e241821",
     "content/post/hello.md": "sha256-d0e0daa22b59ea9fd7a1184da00a5267bfe04cddaa082c7a734c9796b8ce244d",
-    "content/post/second.md": "sha256-694cffdca8b3b756949e09f52238a0cc4ef39989d3f890c509a17f1b04deff64",
+    "content/post/second.md": "sha256-2a53717c8f928365f5552241f694db0be47bb5cf8b180a9947d26268f2bf8b25",
     "wend/override/beautifulWend/sfc/beautifulWend-footer.vue": "sha256-fdce27b81c8e84b5fc0c94824f8dc90880608dc779ee3167ad7d93c7721d6500",
     "wend.json": "sha256-17fe1f85f25eae52116299bd9bfe1948ea92fbdfd5f68f3d9d8bcfd8b84fbdf7"
   },
   "pages": {
     "/": {
       "title": "Edit in Infusion - review site",
-      "layers": [],
+      "layers": [
+        "fluid.demos.colourBox"
+      ],
       "kind": "home",
       "source": "content/_index.md",
       "headings": [],
       "outputPath": "/index.html",
-      "output": "sha256-2c4404cb9eb660a9de0551a1917436414d7726bf71b38831bd9a12d91daa7180",
+      "output": "sha256-fe0bec8740c279ebcb48fe9d2f35cc80774fa4ed06db20e850cff0e04e7b323e",
       "inputs": [
         "#template",
         "content/_index.md",
@@ -29,12 +31,14 @@
     },
     "/post/": {
       "title": "post",
-      "layers": [],
+      "layers": [
+        "fluid.demos.colourBox"
+      ],
       "kind": "section",
       "source": null,
       "headings": [],
       "outputPath": "/post/index.html",
-      "output": "sha256-99f670f01fe4fa0fd948c0c342695ac4434e82a327d28e8ef95d2ca9c678e52c",
+      "output": "sha256-d13955fd2d37ae33222c85acd0b9cbd589d8a451fc8bc25ff2e594fca9f182dd",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -48,7 +52,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/page/index.html",
-      "output": "sha256-446d85605c02bdac59bb1d9969cd5eaa5e3a85163564023c7c1f8d7363256993",
+      "output": "sha256-17742cd1bfbbaf76df4f110b7b07998528f79de0edf2cc566154128cb6600b5d",
       "inputs": [
         "#template",
         "content/page/about.md"
@@ -72,7 +76,7 @@
         }
       ],
       "outputPath": "/post/hello/index.html",
-      "output": "sha256-e4090838e30ac04f30a2b5c52cc11ec6e997d780b10fc7fc5a9c417bd8877d3a",
+      "output": "sha256-41504e42e7a5c11a5ec4ffd3de4aba8d0a783e3bcfb203084341d2b1d5a73e1f",
       "inputs": [
         "#template",
         "content/post/hello.md"
@@ -80,12 +84,14 @@
     },
     "/post/second/": {
       "title": "A second post",
-      "layers": [],
+      "layers": [
+        "fluid.demos.colourBox"
+      ],
       "kind": "page",
       "source": "content/post/second.md",
       "headings": [],
       "outputPath": "/post/second/index.html",
-      "output": "sha256-4cd7b6954b2e5f1064bb1432b52bd0896a92acaf58c107cdfefd870b59679051",
+      "output": "sha256-beb76c44cfa7677402361c932a0e89d90a82ad406e257cfa58011b3c1425a1cf",
       "inputs": [
         "#template",
         "content/post/second.md"
@@ -98,7 +104,7 @@
       "source": "content/page/about.md",
       "headings": [],
       "outputPath": "/page/about/index.html",
-      "output": "sha256-29e41bcb5a908fb8004d7e33d10f0f7c6a93a146b14e15302ab8a128d8136483",
+      "output": "sha256-179d270b9edbacbe72485ff477360193be7116e3c672090ae0127594e62d1ffd",
       "inputs": [
         "#template",
         "content/page/about.md"
@@ -111,7 +117,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/tags/index.html",
-      "output": "sha256-fe3dfa572a0b888cb73d46006ce639e483786672cdcf1e6216641b500cbed58e",
+      "output": "sha256-ed3f9ac44964a679f53bb04b53e970ea7b565c36d0f1578eff3317ff2747d023",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -120,12 +126,14 @@
     },
     "/tags/sandbox/": {
       "title": "sandbox",
-      "layers": [],
+      "layers": [
+        "fluid.demos.colourBox"
+      ],
       "kind": "term",
       "source": null,
       "headings": [],
       "outputPath": "/tags/sandbox/index.html",
-      "output": "sha256-93e8bf5393b6274b6cdb680e5f6506f6ab5c39ab1668f686336a53e461dfe650",
+      "output": "sha256-5183e6987e2959dd7c77735b7498d6b13a9752152a56ade0ddc92d8cf0aa3678",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -139,7 +147,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/categories/index.html",
-      "output": "sha256-795f311b6bfeae6af67190120ade1a1c5e9ae81e944b574becf67335095d40df",
+      "output": "sha256-708339398ee776129003e92925697612a27e1661342bbb4e74c4298b66b8ce79",
       "inputs": [
         "#template"
       ]
@@ -151,7 +159,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/404.html",
-      "output": "sha256-199d0d26d800503b9781d290724a191b0b2bc5f10ffe541c82eff2f08a0d3741",
+      "output": "sha256-3f9ea15975a44eec60d97c1177eda263e5ec47f5a5cea22301d620ae1fb16620",
       "inputs": [
         "#template"
       ]
@@ -161,8 +169,15 @@
     "/img/pond.jpg"
   ],
   "staticFiles": {
-    "static/img/pond.jpg": "sha256-4860c3a27fef560c491af335e53a588f03631547b8e0f4abf2195d31520083c0"
+    "static/img/pond.jpg": "sha256-4860c3a27fef560c491af335e53a588f03631547b8e0f4abf2195d31520083c0",
+    "static/sfc/fluid-demos-colourBox.vue": "sha256-51135ce42f43c13ee2cd42e19e9a2e3542a7d7611793e1fe3ba169f1e112168d"
   },
-  "widgets": {},
+  "widgets": {
+    "fluid.demos.colourBox": {
+      "path": "static/sfc/fluid-demos-colourBox.vue",
+      "inherited": false,
+      "uses": []
+    }
+  },
   "bases": []
 }

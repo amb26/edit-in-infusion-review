@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en" itemtype="http://schema.org/WebPage" itemscope fluid-site-root="../../"><head><meta charset="utf-8"
+<!DOCTYPE html><html fluid-page-boot="" lang="en" itemtype="http://schema.org/WebPage" itemscope fluid-site-root="../../"><head><meta charset="utf-8"
 ><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0" name="viewport"
 ><title>A second post - Edit in Infusion - review site</title
 ><meta content="Another post to edit, so that the list of posts has more than one, and so that an edit held on one post can be seen from another. Edits not yet committed are kept in your browser,…" name="description"
@@ -18,6 +18,51 @@
 ><link href="../../css/syntax.css" rel="stylesheet"
 ><link href="../../css/codeblock.css" rel="stylesheet"
 ><link href="../../css/beautifulWend.css" rel="stylesheet"
+><style id="fl-style-fluid.demos.colourBox-0">
+.colourbox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    box-sizing: border-box;
+    background-color: #fff;
+    font-family: sans-serif;
+}
+
+.colourbox-box {
+    width: 160px;
+    height: 160px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.colourbox-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.colourbox-button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.colourbox-button-red {
+    background-color: #e53935;
+}
+
+.colourbox-button-green {
+    background-color: #43a047;
+}
+
+.colourbox-button-blue {
+    background-color: #1e88e5;
+}
+</style
 ><script fluid-hydrated="provenance" id="fluid-provenance" type="application/fluid-provenance+json">
 {
  "version": 1,
@@ -113,7 +158,8 @@
    "%wend/sfc/wend-stylesheetTag.vue",
    "%beautifulWend/sfc/beautifulWend-tags.vue",
    "%beautifulWend/sfc/beautifulWend-termPanel.vue",
-   "%reviewSite/sfc/shortcodes/wend-shortcode-figure.vue"
+   "%reviewSite/sfc/shortcodes/wend-shortcode-figure.vue",
+   "%wendWidgets/fluid-demos-colourBox.vue"
   ],
   "pageBoot": "../../js/wend-wend/js/pageBoot.js",
   "root": "beautifulWend.site"
@@ -155,7 +201,7 @@
  },
  "source": {
   "path": "content/post/second.md",
-  "hash": "sha256-694cffdca8b3b756949e09f52238a0cc4ef39989d3f890c509a17f1b04deff64"
+  "hash": "sha256-2a53717c8f928365f5552241f694db0be47bb5cf8b180a9947d26268f2bf8b25"
  },
  "blocks": [
   {
@@ -169,7 +215,12 @@
  ],
  "widgets": {
   "dir": "static/sfc",
-  "layers": []
+  "layers": [
+   {
+    "layer": "fluid.demos.colourBox",
+    "src": "../../sfc/fluid-demos-colourBox.vue"
+   }
+  ]
  },
  "images": {
   "dir": "static/img"
@@ -196,6 +247,10 @@ from another. Edits not yet committed are kept in your browser, and shown on the
 >
 <p>Here is a further paragraph.</p
 >
+<div class="colourbox" fluid-potentia="{&quot;$live&quot;:{&quot;/&quot;:{&quot;state&quot;:{&quot;colour&quot;:&quot;green&quot;}}}}" fluid-id="colourBox-1" fluid-layers="fluid.demos.colourBox"><div style="background-color: green" class="colourbox-box"></div
+><div class="colourbox-buttons"><button class="colourbox-button colourbox-button-red">Red</button><button class="colourbox-button colourbox-button-green">Green</button><button class="colourbox-button colourbox-button-blue">Blue</button></div
+></div
+>
 <p>And another one here</p
 >
 <p>&#160;</p
@@ -221,6 +276,8 @@ from another. Edits not yet committed are kept in your browser, and shown on the
 ></div
 ></div
 ></footer
+><fluid-module src="../../js/wend-wend/" id="wend"></fluid-module><fluid-module src="../../js/wend-beautifulWend/" id="beautifulWend"></fluid-module><fluid-module src="../../js/wend-reviewSite/" id="reviewSite"></fluid-module><fluid-import src="%beautifulWend/adapt/disclaimer/beautifulWend-feature-disclaimer.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/disclaimer/beautifulWend-footer-disclaimer.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/gcse/beautifulWend-document-gcse.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/gcse/beautifulWend-feature-gcse.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/gcse/beautifulWend-navbar-gcse.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/gcse/beautifulWend-navItem-gcseSearch.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/hljs/beautifulWend-document-hljs.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/katex/beautifulWend-document-katex.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/multilingual/beautifulWend-feature-multilingual.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/multilingual/beautifulWend-navbar-multilingual.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/multilingual/beautifulWend-navItem-languages.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/multilingual/beautifulWend-postMeta-translations.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/piwik/beautifulWend-document-piwik.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/piwik/beautifulWend-feature-piwik.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/selfHosted/beautifulWend-document-selfHosted.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/selfHosted/beautifulWend-feature-selfHosted.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/staticman/beautifulWend-document-staticman.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/staticman/beautifulWend-feature-staticman.vue"></fluid-import><fluid-import src="%beautifulWend/adapt/staticman/beautifulWend-postMeta-staticman.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/i18n/beautifulWend-i18n-en.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/i18n/beautifulWend-i18n.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/kinds/beautifulWend-kind-404.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/kinds/beautifulWend-kind-home.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/kinds/beautifulWend-kind-page.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/kinds/beautifulWend-kind-section.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/kinds/beautifulWend-kind-taxonomy.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/kinds/beautifulWend-kind-term.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/kinds/beautifulWend-type-page.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/kinds/beautifulWend-type-post.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-comments-giscus.vue"></fluid-import><fluid-import src="%wend/sfc/wend-alias.vue"></fluid-import><fluid-import src="%wend/sfc/wend-content.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-document.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-footer.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-header-bigimg.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-header-home.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-header-page.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-header-post.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-header.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-head.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-listPager.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-main-home.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-main-list.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-main-notFound.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-main-single.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-main-terms.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-main.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-mediaIcons.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-mediaIcon.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-navbar.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-navItem-leaf.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-navItem-parent.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-navItem.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-pageMeta.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-pager.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-postMeta.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-postPreview.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-relatedPosts.vue"></fluid-import><fluid-import src="%wend/sfc/wend-scriptTag.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-shareLinks.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-site.vue"></fluid-import><fluid-import src="%wend/sfc/wend-stylesheetTag.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-tags.vue"></fluid-import><fluid-import src="%beautifulWend/sfc/beautifulWend-termPanel.vue"></fluid-import><fluid-import src="%reviewSite/sfc/shortcodes/wend-shortcode-figure.vue"></fluid-import><fluid-module src="../../sfc/" id="wendWidgets"></fluid-module><fluid-import src="%wendWidgets/fluid-demos-colourBox.vue"></fluid-import><script fluid-hydrated="%infusion-6" src="../../js/infusion-6/src/framework/core/js/FluidBoot.js"></script
+><script data-fluid-boot-page="" fluid-hydrated="%wend" src="../../js/wend-wend/js/pageBoot.js"></script
 ></body
 ></html
 >

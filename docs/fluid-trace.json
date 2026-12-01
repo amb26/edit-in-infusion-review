@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "commit": "564bbd01863103e85a65a8464c924cea9371a201",
+  "commit": "1c3bed406f3be47df001bf2300bf6c66e01a0b3b",
   "infusion": "6.7.15",
-  "template": "sha256-399e04bc200c1888dd56af82d2df4b2d4312dbae29ffecf77aa4e8fd9740907d",
+  "template": "sha256-5d0df485e22746de598044370d5f9e6de9339861e98416e22d8cff8e284d5bf3",
   "sources": {
     "content/_index.md": "sha256-9d4b5108254c3eea62d99bfaf83e272569950371ce71f5eca8aa9bce18726085",
     "content/page/about.md": "sha256-cc85e2ad063efd6d6ad270936122e610628f2a2561e7a08defc927288e241821",
@@ -19,7 +19,7 @@
       "source": "content/_index.md",
       "headings": [],
       "outputPath": "/index.html",
-      "output": "sha256-b46beee838bdd1c6c176387384d15a09878612d85b97c7808147cb1abff8bf2d",
+      "output": "sha256-2c4404cb9eb660a9de0551a1917436414d7726bf71b38831bd9a12d91daa7180",
       "inputs": [
         "#template",
         "content/_index.md",
@@ -34,7 +34,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/post/index.html",
-      "output": "sha256-9a7d6f2ec5ba9383301499bd6ec125e122f02eef9b833c9c17bffda47619c01f",
+      "output": "sha256-99f670f01fe4fa0fd948c0c342695ac4434e82a327d28e8ef95d2ca9c678e52c",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -48,7 +48,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/page/index.html",
-      "output": "sha256-f6ca6f5498fe18f6eccdbd6b9046734a845173df2602f33a8ee049034176fa97",
+      "output": "sha256-446d85605c02bdac59bb1d9969cd5eaa5e3a85163564023c7c1f8d7363256993",
       "inputs": [
         "#template",
         "content/page/about.md"
@@ -72,7 +72,7 @@
         }
       ],
       "outputPath": "/post/hello/index.html",
-      "output": "sha256-d0235ade9431b42164eb6ab8b1bc5f7e352a980b191cbc52d87613e7f754bb77",
+      "output": "sha256-e4090838e30ac04f30a2b5c52cc11ec6e997d780b10fc7fc5a9c417bd8877d3a",
       "inputs": [
         "#template",
         "content/post/hello.md"
@@ -85,7 +85,7 @@
       "source": "content/post/second.md",
       "headings": [],
       "outputPath": "/post/second/index.html",
-      "output": "sha256-ffe6045b19f38c22e321e5fed1939880ad8567c80bffc1731b9512529e34e515",
+      "output": "sha256-4cd7b6954b2e5f1064bb1432b52bd0896a92acaf58c107cdfefd870b59679051",
       "inputs": [
         "#template",
         "content/post/second.md"
@@ -98,7 +98,7 @@
       "source": "content/page/about.md",
       "headings": [],
       "outputPath": "/page/about/index.html",
-      "output": "sha256-e6b2c3ece7bb8591a31e5f4e993cd977a8b7ad6aa0eead6d430deb380dec06ae",
+      "output": "sha256-29e41bcb5a908fb8004d7e33d10f0f7c6a93a146b14e15302ab8a128d8136483",
       "inputs": [
         "#template",
         "content/page/about.md"
@@ -111,7 +111,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/tags/index.html",
-      "output": "sha256-f1769eb277193e7618817df8c3826846cc488b93d230b4b2531810697c455b21",
+      "output": "sha256-fe3dfa572a0b888cb73d46006ce639e483786672cdcf1e6216641b500cbed58e",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -125,7 +125,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/tags/sandbox/index.html",
-      "output": "sha256-bbafd45c823f639a46b0e5a1555a8d0620540d9bac4c7219bc34c5981f474174",
+      "output": "sha256-93e8bf5393b6274b6cdb680e5f6506f6ab5c39ab1668f686336a53e461dfe650",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -139,7 +139,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/categories/index.html",
-      "output": "sha256-bada6ed1e5c03838d945c280828a28db9da86a8b2fac8233e8e2f77857e70f80",
+      "output": "sha256-795f311b6bfeae6af67190120ade1a1c5e9ae81e944b574becf67335095d40df",
       "inputs": [
         "#template"
       ]
@@ -151,7 +151,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/404.html",
-      "output": "sha256-bf06ffc1103a5749f1c0c0a74d21aaa18ca4c54a152cda23078d8698e60c55eb",
+      "output": "sha256-199d0d26d800503b9781d290724a191b0b2bc5f10ffe541c82eff2f08a0d3741",
       "inputs": [
         "#template"
       ]
@@ -161,15 +161,8 @@
     "/img/pond.jpg"
   ],
   "staticFiles": {
-    "static/img/pond.jpg": "sha256-4860c3a27fef560c491af335e53a588f03631547b8e0f4abf2195d31520083c0",
-    "static/sfc/fluid-demos-ai-colourBox.vue": "sha256-92c9f120db8f53d7bbc5e0e51b2b41c17510babd4215a07985dbab8a32a9d23f"
+    "static/img/pond.jpg": "sha256-4860c3a27fef560c491af335e53a588f03631547b8e0f4abf2195d31520083c0"
   },
-  "widgets": {
-    "fluid.demos.ai.colourBox": {
-      "path": "static/sfc/fluid-demos-ai-colourBox.vue",
-      "inherited": false,
-      "uses": []
-    }
-  },
+  "widgets": {},
   "bases": []
 }

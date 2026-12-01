@@ -3,7 +3,7 @@
  "infusion": "6.7.15",
  "documents": {
   "https://amb26.github.io/edit-in-infusion-review/": {
-   "effects": 119,
+   "effects": 113,
    "sources": [
     "content/_index.md",
     "content/post/hello.md",
@@ -53,7 +53,6 @@
     "layer beautifulWend.tags": "sha256-eb78eb0056b53a3897e8888459b2d0fa32d651b82e914cdb11843b758d78cbc7",
     "layer fluid.component": "infusion-6@6.7.15",
     "layer fluid.componentList": "infusion-6@6.7.15",
-    "layer fluid.demos.colourBox": "sha256-51135ce42f43c13ee2cd42e19e9a2e3542a7d7611793e1fe3ba169f1e112168d",
     "layer fluid.listViewComponent": "infusion-6@6.7.15",
     "layer fluid.outputDocumentView": "infusion-6@6.7.15",
     "layer fluid.partialViewComponent": "infusion-6@6.7.15",
@@ -63,8 +62,6 @@
     "layer fluid.templateBlock": "infusion-6@6.7.15",
     "layer fluid.templateBlockView": "infusion-6@6.7.15",
     "layer fluid.templateViewComponent": "infusion-6@6.7.15",
-    "layer fluid.topLevelWidget": "infusion-6@6.7.15",
-    "layer fluid.topLevelWidgetView": "infusion-6@6.7.15",
     "layer fluid.viewComponent": "infusion-6@6.7.15",
     "layer wend.content": "sha256-9ad2182761ec83ca133ab196233d9190191c43849f54d706209635b7fe8a9b56",
     "layer wend.stylesheetTag": "sha256-42e90452a6ab274518092bb7e09eedeb9fde89689063fb7b3f70ff04a594c958",
@@ -113,8 +110,8 @@
     "model site.pages[/post/hello/].then": "sha256-eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
     "model site.pages[/post/hello/].title": "sha256-b9cd030d71411e5ed259d167af286031ad3545b0d93dfefc7a0928cbd40545fd",
     "model site.pages[/post/hello/].truncated": "sha256-b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-    "model site.pages[/post/second/]": "sha256-598e57e63512273313dfc2e784ae6a9e6529c5d8dc229f5b9d5a017acec3634b",
-    "model site.pages[/post/second/].content": "sha256-236e1ee0e25e1ad2515e0fb8078682743b1f9a5c7e48ad39404924fe54f587bc",
+    "model site.pages[/post/second/]": "sha256-3eb3bb783fed1f2da75209e6e8e50ccb609ea0849789555b10b260e7d51b0ba5",
+    "model site.pages[/post/second/].content": "sha256-7c463e6392dc1129c518a49d35dd2403a4f6e1044f4de53a843d4582c4575057",
     "model site.pages[/post/second/].date": "sha256-ade8b976cba02a9c5408fe0c3dad2a3495b8a6a2c09810ce5afc7b094844864d",
     "model site.pages[/post/second/].params": "sha256-b09880215bb31c0f3aed7b32324efea1d6a6e71648feef19e472e406cc28ce58",
     "model site.pages[/post/second/].params.image": "sha256-eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
@@ -138,12 +135,11 @@
     "template beautifulWend.postMeta": "sha256-6d74534a1805f598e49a52860301ca03092bf5e56c76a7d68a0a15978e53fd6f",
     "template beautifulWend.postPreview": "sha256-e99c55201c2d160d4888bcbd6876b4dacdedeffd2caa5cb60483aad748990a76",
     "template beautifulWend.tags": "sha256-eb78eb0056b53a3897e8888459b2d0fa32d651b82e914cdb11843b758d78cbc7",
-    "template fluid.demos.colourBox": "sha256-51135ce42f43c13ee2cd42e19e9a2e3542a7d7611793e1fe3ba169f1e112168d",
     "template wend.stylesheetTag": "sha256-42e90452a6ab274518092bb7e09eedeb9fde89689063fb7b3f70ff04a594c958"
    }
   },
   "https://amb26.github.io/edit-in-infusion-review/post/": {
-   "effects": 104,
+   "effects": 98,
    "sources": [
     "content/post/hello.md",
     "content/post/second.md"
@@ -185,7 +181,6 @@
     "layer beautifulWend.tags": "sha256-eb78eb0056b53a3897e8888459b2d0fa32d651b82e914cdb11843b758d78cbc7",
     "layer fluid.component": "infusion-6@6.7.15",
     "layer fluid.componentList": "infusion-6@6.7.15",
-    "layer fluid.demos.colourBox": "sha256-51135ce42f43c13ee2cd42e19e9a2e3542a7d7611793e1fe3ba169f1e112168d",
     "layer fluid.listViewComponent": "infusion-6@6.7.15",
     "layer fluid.outputDocumentView": "infusion-6@6.7.15",
     "layer fluid.resolveRoot": "infusion-6@6.7.15",
@@ -194,8 +189,6 @@
     "layer fluid.templateBlock": "infusion-6@6.7.15",
     "layer fluid.templateBlockView": "infusion-6@6.7.15",
     "layer fluid.templateViewComponent": "infusion-6@6.7.15",
-    "layer fluid.topLevelWidget": "infusion-6@6.7.15",
-    "layer fluid.topLevelWidgetView": "infusion-6@6.7.15",
     "layer fluid.viewComponent": "infusion-6@6.7.15",
     "layer wend.content": "sha256-9ad2182761ec83ca133ab196233d9190191c43849f54d706209635b7fe8a9b56",
     "layer wend.stylesheetTag": "sha256-42e90452a6ab274518092bb7e09eedeb9fde89689063fb7b3f70ff04a594c958",
@@ -240,8 +233,8 @@
     "model site.pages[/post/hello/].then": "sha256-eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
     "model site.pages[/post/hello/].title": "sha256-b9cd030d71411e5ed259d167af286031ad3545b0d93dfefc7a0928cbd40545fd",
     "model site.pages[/post/hello/].truncated": "sha256-b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-    "model site.pages[/post/second/]": "sha256-598e57e63512273313dfc2e784ae6a9e6529c5d8dc229f5b9d5a017acec3634b",
-    "model site.pages[/post/second/].content": "sha256-236e1ee0e25e1ad2515e0fb8078682743b1f9a5c7e48ad39404924fe54f587bc",
+    "model site.pages[/post/second/]": "sha256-3eb3bb783fed1f2da75209e6e8e50ccb609ea0849789555b10b260e7d51b0ba5",
+    "model site.pages[/post/second/].content": "sha256-7c463e6392dc1129c518a49d35dd2403a4f6e1044f4de53a843d4582c4575057",
     "model site.pages[/post/second/].date": "sha256-ade8b976cba02a9c5408fe0c3dad2a3495b8a6a2c09810ce5afc7b094844864d",
     "model site.pages[/post/second/].params": "sha256-b09880215bb31c0f3aed7b32324efea1d6a6e71648feef19e472e406cc28ce58",
     "model site.pages[/post/second/].params.image": "sha256-eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
@@ -263,7 +256,6 @@
     "template beautifulWend.postMeta": "sha256-6d74534a1805f598e49a52860301ca03092bf5e56c76a7d68a0a15978e53fd6f",
     "template beautifulWend.postPreview": "sha256-e99c55201c2d160d4888bcbd6876b4dacdedeffd2caa5cb60483aad748990a76",
     "template beautifulWend.tags": "sha256-eb78eb0056b53a3897e8888459b2d0fa32d651b82e914cdb11843b758d78cbc7",
-    "template fluid.demos.colourBox": "sha256-51135ce42f43c13ee2cd42e19e9a2e3542a7d7611793e1fe3ba169f1e112168d",
     "template wend.stylesheetTag": "sha256-42e90452a6ab274518092bb7e09eedeb9fde89689063fb7b3f70ff04a594c958"
    }
   },
@@ -477,7 +469,7 @@
    }
   },
   "https://amb26.github.io/edit-in-infusion-review/post/second/": {
-   "effects": 88,
+   "effects": 82,
    "sources": [
     "content/post/second.md"
    ],
@@ -519,7 +511,6 @@
     "layer beautifulWend.type.post": "sha256-c4b7e20c841962f83e24c6efc17c8704b479f0600ecf0b1e5b035dad59c78b94",
     "layer fluid.component": "infusion-6@6.7.15",
     "layer fluid.componentList": "infusion-6@6.7.15",
-    "layer fluid.demos.colourBox": "sha256-51135ce42f43c13ee2cd42e19e9a2e3542a7d7611793e1fe3ba169f1e112168d",
     "layer fluid.listViewComponent": "infusion-6@6.7.15",
     "layer fluid.outputDocumentView": "infusion-6@6.7.15",
     "layer fluid.partialViewComponent": "infusion-6@6.7.15",
@@ -529,8 +520,6 @@
     "layer fluid.templateBlock": "infusion-6@6.7.15",
     "layer fluid.templateBlockView": "infusion-6@6.7.15",
     "layer fluid.templateViewComponent": "infusion-6@6.7.15",
-    "layer fluid.topLevelWidget": "infusion-6@6.7.15",
-    "layer fluid.topLevelWidgetView": "infusion-6@6.7.15",
     "layer fluid.viewComponent": "infusion-6@6.7.15",
     "layer wend.content": "sha256-9ad2182761ec83ca133ab196233d9190191c43849f54d706209635b7fe8a9b56",
     "layer wend.stylesheetTag": "sha256-42e90452a6ab274518092bb7e09eedeb9fde89689063fb7b3f70ff04a594c958",
@@ -556,8 +545,8 @@
     "model site.documents.4.page.nextInSection.title": "sha256-b9cd030d71411e5ed259d167af286031ad3545b0d93dfefc7a0928cbd40545fd",
     "model site.documents.4.page.params.tags (keys)": "sha256-a37bbbb0764cc5bf8d8c251cb1c95e3d2e142934792916ccb362ceb5902d9f0b",
     "model site.documents.4.stylesheets (keys)": "sha256-e5ec98efd3da166d1bcd0a67f8e6d1cca9af2cf74c164d60b4d8cb37b6a8d653",
-    "model site.pages[/post/second/]": "sha256-598e57e63512273313dfc2e784ae6a9e6529c5d8dc229f5b9d5a017acec3634b",
-    "model site.pages[/post/second/].content": "sha256-236e1ee0e25e1ad2515e0fb8078682743b1f9a5c7e48ad39404924fe54f587bc",
+    "model site.pages[/post/second/]": "sha256-3eb3bb783fed1f2da75209e6e8e50ccb609ea0849789555b10b260e7d51b0ba5",
+    "model site.pages[/post/second/].content": "sha256-7c463e6392dc1129c518a49d35dd2403a4f6e1044f4de53a843d4582c4575057",
     "model site.pages[/post/second/].date": "sha256-ade8b976cba02a9c5408fe0c3dad2a3495b8a6a2c09810ce5afc7b094844864d",
     "model site.pages[/post/second/].description": "sha256-eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
     "model site.pages[/post/second/].kind": "sha256-861424bc7e8c804146c9e7eb0b516385deb10194de8c499a610211cee07832d8",
@@ -584,7 +573,6 @@
     "template beautifulWend.pager": "sha256-7aba27897ecf0876da3c22016b6abeccceec8c96affccae6ddefde47b1b45e04",
     "template beautifulWend.postMeta": "sha256-6d74534a1805f598e49a52860301ca03092bf5e56c76a7d68a0a15978e53fd6f",
     "template beautifulWend.tags": "sha256-eb78eb0056b53a3897e8888459b2d0fa32d651b82e914cdb11843b758d78cbc7",
-    "template fluid.demos.colourBox": "sha256-51135ce42f43c13ee2cd42e19e9a2e3542a7d7611793e1fe3ba169f1e112168d",
     "template wend.stylesheetTag": "sha256-42e90452a6ab274518092bb7e09eedeb9fde89689063fb7b3f70ff04a594c958"
    }
   },
@@ -777,7 +765,7 @@
    }
   },
   "https://amb26.github.io/edit-in-infusion-review/tags/sandbox/": {
-   "effects": 104,
+   "effects": 98,
    "sources": [
     "content/post/hello.md",
     "content/post/second.md"
@@ -819,7 +807,6 @@
     "layer beautifulWend.tags": "sha256-eb78eb0056b53a3897e8888459b2d0fa32d651b82e914cdb11843b758d78cbc7",
     "layer fluid.component": "infusion-6@6.7.15",
     "layer fluid.componentList": "infusion-6@6.7.15",
-    "layer fluid.demos.colourBox": "sha256-51135ce42f43c13ee2cd42e19e9a2e3542a7d7611793e1fe3ba169f1e112168d",
     "layer fluid.listViewComponent": "infusion-6@6.7.15",
     "layer fluid.outputDocumentView": "infusion-6@6.7.15",
     "layer fluid.resolveRoot": "infusion-6@6.7.15",
@@ -828,8 +815,6 @@
     "layer fluid.templateBlock": "infusion-6@6.7.15",
     "layer fluid.templateBlockView": "infusion-6@6.7.15",
     "layer fluid.templateViewComponent": "infusion-6@6.7.15",
-    "layer fluid.topLevelWidget": "infusion-6@6.7.15",
-    "layer fluid.topLevelWidgetView": "infusion-6@6.7.15",
     "layer fluid.viewComponent": "infusion-6@6.7.15",
     "layer wend.content": "sha256-9ad2182761ec83ca133ab196233d9190191c43849f54d706209635b7fe8a9b56",
     "layer wend.stylesheetTag": "sha256-42e90452a6ab274518092bb7e09eedeb9fde89689063fb7b3f70ff04a594c958",
@@ -861,8 +846,8 @@
     "model site.pages[/post/hello/].then": "sha256-eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
     "model site.pages[/post/hello/].title": "sha256-b9cd030d71411e5ed259d167af286031ad3545b0d93dfefc7a0928cbd40545fd",
     "model site.pages[/post/hello/].truncated": "sha256-b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-    "model site.pages[/post/second/]": "sha256-598e57e63512273313dfc2e784ae6a9e6529c5d8dc229f5b9d5a017acec3634b",
-    "model site.pages[/post/second/].content": "sha256-236e1ee0e25e1ad2515e0fb8078682743b1f9a5c7e48ad39404924fe54f587bc",
+    "model site.pages[/post/second/]": "sha256-3eb3bb783fed1f2da75209e6e8e50ccb609ea0849789555b10b260e7d51b0ba5",
+    "model site.pages[/post/second/].content": "sha256-7c463e6392dc1129c518a49d35dd2403a4f6e1044f4de53a843d4582c4575057",
     "model site.pages[/post/second/].date": "sha256-ade8b976cba02a9c5408fe0c3dad2a3495b8a6a2c09810ce5afc7b094844864d",
     "model site.pages[/post/second/].params": "sha256-b09880215bb31c0f3aed7b32324efea1d6a6e71648feef19e472e406cc28ce58",
     "model site.pages[/post/second/].params.image": "sha256-eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
@@ -899,7 +884,6 @@
     "template beautifulWend.postMeta": "sha256-6d74534a1805f598e49a52860301ca03092bf5e56c76a7d68a0a15978e53fd6f",
     "template beautifulWend.postPreview": "sha256-e99c55201c2d160d4888bcbd6876b4dacdedeffd2caa5cb60483aad748990a76",
     "template beautifulWend.tags": "sha256-eb78eb0056b53a3897e8888459b2d0fa32d651b82e914cdb11843b758d78cbc7",
-    "template fluid.demos.colourBox": "sha256-51135ce42f43c13ee2cd42e19e9a2e3542a7d7611793e1fe3ba169f1e112168d",
     "template wend.stylesheetTag": "sha256-42e90452a6ab274518092bb7e09eedeb9fde89689063fb7b3f70ff04a594c958"
    }
   },

@@ -11,6 +11,8 @@ from another. Edits not yet committed are kept in your browser, and shown on the
 
 Here is a further paragraph.
 
+<div fluid-layers="fluid.demos.colourBox" fluid-id="colourBox-1" fluid-potentia='{"$live":{"/":{"state":{"colour":"green"}}}}'></div>
+
 And another one here
 
 

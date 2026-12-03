@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "commit": "d21ee7d56b106854506d8ae484c62b7edf7c878e",
-  "infusion": "6.7.20",
-  "template": "sha256-f3e188b0c7bcdc0f6d8c1dc71d2583c666eda684931f294e68bffec3159eb631",
+  "commit": "92ad8bb89ccd5347df8951763ba023e29024009a",
+  "infusion": "6.7.22",
+  "template": "sha256-b409d5c02fd4873541e70c728f60a9fd2310d8ed85cafa5729f929b542cd4726",
   "sources": {
     "content/_index.md": "sha256-9d4b5108254c3eea62d99bfaf83e272569950371ce71f5eca8aa9bce18726085",
     "content/page/about.md": "sha256-cc85e2ad063efd6d6ad270936122e610628f2a2561e7a08defc927288e241821",
@@ -21,7 +21,7 @@
       "source": "content/_index.md",
       "headings": [],
       "outputPath": "/index.html",
-      "output": "sha256-2a385028dde47dfe4dce3e2195de301e2a307ea3b35ee4de1601096cac3aca06",
+      "output": "sha256-598d626c3ce2ae2aab30046d81baceef1cfc281d918954cd02aa235a14ae852a",
       "inputs": [
         "#template",
         "content/_index.md",
@@ -38,7 +38,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/post/index.html",
-      "output": "sha256-48787e94a78171b18630489978a85e38f472c2abe8433c7ca05d9b98b53df9cc",
+      "output": "sha256-14063fb974a4c147eca1c863633170739578a69e3d641e3d17416114e8d5749b",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -52,7 +52,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/page/index.html",
-      "output": "sha256-dd9667ea0bec2addbb66b62055af3854d1ff66da9a5197eee52eead14b4a47c0",
+      "output": "sha256-cb104bb76242d9282c02a56f3a308cad3ee7c7352062f96705498f9135d8907a",
       "inputs": [
         "#template",
         "content/page/about.md"
@@ -76,7 +76,7 @@
         }
       ],
       "outputPath": "/post/hello/index.html",
-      "output": "sha256-2ff10fdf9317fb81f3c1e62467f3402c59edec93b8e080f58899f7090299f9ed",
+      "output": "sha256-6edf39cf8be844829ebede971ee73a7dcbbc8f4d4a63a67caff465dad2149791",
       "inputs": [
         "#template",
         "content/post/hello.md"
@@ -91,7 +91,7 @@
       "source": "content/post/second.md",
       "headings": [],
       "outputPath": "/post/second/index.html",
-      "output": "sha256-8a930a0ec7bfdf81731b50dcb0aa9c024cfa66db0389732d92d1dd32b076a857",
+      "output": "sha256-32ddea2874c5e898f4da60a662b8810d2c0182f174161c848a6e2e0f7c3789c9",
       "inputs": [
         "#template",
         "content/post/second.md"
@@ -104,7 +104,7 @@
       "source": "content/page/about.md",
       "headings": [],
       "outputPath": "/page/about/index.html",
-      "output": "sha256-f5cffabb04d2906c7ecf55bdfbce94f762fbfad7a40dcf567b9f4f85b3736472",
+      "output": "sha256-93d1f5cae05220623a2a82637ad3f5ec4363984f2edcdef2ae6cd7fb7b75bfbb",
       "inputs": [
         "#template",
         "content/page/about.md"
@@ -117,7 +117,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/tags/index.html",
-      "output": "sha256-9169d88e303a4eae5855af615972d325a8be0445eb908427cb322edca56222f3",
+      "output": "sha256-56039d5e9eb76ad7de7e39f99829b73ef908fa6c53a425aa592754bba91f8f27",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -133,7 +133,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/tags/sandbox/index.html",
-      "output": "sha256-ae15fd862276fde360818d78523574c9ee9a967acf380ea01085e03820221cd0",
+      "output": "sha256-be293e5cfc8a3ef8127837dd75c1f8dd6605cfde8c737628be3f880f591a1c9a",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -147,7 +147,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/categories/index.html",
-      "output": "sha256-3382d7bf244a79aa3b1d7a0f991def071a45796cf526d13fec341f2e6abed94b",
+      "output": "sha256-3753694085a48140bec998da2ca21713c94ef945a79b44e16c17a556a050175e",
       "inputs": [
         "#template"
       ]
@@ -159,7 +159,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/404.html",
-      "output": "sha256-948cc8f604852b27f6195d15af693e540ac0eb38f6055cedd2e788e312a9249d",
+      "output": "sha256-dee9d659b9bfda1affe9cf94732a40ce7c58f936354e0b29a4aae806d33a55fa",
       "inputs": [
         "#template"
       ]
@@ -176,7 +176,8 @@
     "fluid.demos.colourPicker": {
       "path": "static/sfc/fluid-demos-colourPicker.vue",
       "inherited": false,
-      "uses": []
+      "uses": [],
+      "topLevel": true
     }
   },
   "bases": []

@@ -11,10 +11,10 @@ from another. Edits not yet committed are kept in your browser, and shown on the
 
 Here is a further paragraph.
 
+
 And another one here
 
 
 
 &nbsp;
 
-<div fluid-layers="fluid.demos.ai.colourBox" fluid-id="colourBox-1" fluid-potentia='{"view":{"$component":{"shape":{"x":629.3999938964844,"y":70.3333740234375,"w":240,"h":170}}},"$live":{"/":{"state":{"colour":"red"}}}}'></div>

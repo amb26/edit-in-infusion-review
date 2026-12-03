@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "commit": "ee6e80540096139380c1aa7c6605b3ef8a72ce57",
+  "infusion": "6.7.18",
+  "template": "sha256-fec930ddfa426f41fdc104f9d55e29e331d309bd2c567e9b01bb144e5391b3b5",
+  "sources": {
+    "content/_index.md": "sha256-9d4b5108254c3eea62d99bfaf83e272569950371ce71f5eca8aa9bce18726085",
+    "content/page/about.md": "sha256-cc85e2ad063efd6d6ad270936122e610628f2a2561e7a08defc927288e241821",
+    "content/post/hello.md": "sha256-d0e0daa22b59ea9fd7a1184da00a5267bfe04cddaa082c7a734c9796b8ce244d",
+    "content/post/second.md": "sha256-c938e81a5e3719f8dc079dcf064513d8bb47b61c69b81ac8c920c4a3c14a795d",
+    "wend/override/beautifulWend/sfc/beautifulWend-footer.vue": "sha256-fdce27b81c8e84b5fc0c94824f8dc90880608dc779ee3167ad7d93c7721d6500",
+    "wend.json": "sha256-17fe1f85f25eae52116299bd9bfe1948ea92fbdfd5f68f3d9d8bcfd8b84fbdf7"
+  },
+  "pages": {
+    "/": {
+      "title": "Edit in Infusion - review site",
+      "layers": [],
+      "kind": "home",
+      "source": "content/_index.md",
+      "headings": [],
+      "outputPath": "/index.html",
+      "output": "sha256-9c741b2077c4ceed4243c3c33e84d11a37a8fb873f029faef8615acd3668daee",
+      "inputs": [
+        "#template",
+        "content/_index.md",
+        "content/post/hello.md",
+        "content/post/second.md"
+      ]
+    },
+    "/post/": {
+      "title": "post",
+      "layers": [],
+      "kind": "section",
+      "source": null,
+      "headings": [],
+      "outputPath": "/post/index.html",
+      "output": "sha256-66790043f7e05bdd438046fa8569d44adb215ef4766e64bb6e433787ad622fa5",
+      "inputs": [
+        "#template",
+        "content/post/hello.md",
+        "content/post/second.md"
+      ]
+    },
+    "/page/": {
+      "title": "page",
+      "layers": [],
+      "kind": "section",
+      "source": null,
+      "headings": [],
+      "outputPath": "/page/index.html",
+      "output": "sha256-ea468fe6262d63fff848871ab4b4eb1cdc264cec422fe849a4898cb0dfc7f2f6",
+      "inputs": [
+        "#template",
+        "content/page/about.md"
+      ]
+    },
+    "/post/hello/": {
+      "title": "Hello from the review site",
+      "layers": [],
+      "kind": "page",
+      "source": "content/post/hello.md",
+      "headings": [
+        {
+          "id": "things-to-try",
+          "level": 2,
+          "text": "Things to try"
+        },
+        {
+          "id": "committing",
+          "level": 2,
+          "text": "Committing"
+        }
+      ],
+      "outputPath": "/post/hello/index.html",
+      "output": "sha256-45a4f865f06a2c1e750822e136292a0195ef2fd5e3d74f63bef7c9f221fe0971",
+      "inputs": [
+        "#template",
+        "content/post/hello.md"
+      ]
+    },
+    "/post/second/": {
+      "title": "A second post",
+      "layers": [],
+      "kind": "page",
+      "source": "content/post/second.md",
+      "headings": [],
+      "outputPath": "/post/second/index.html",
+      "output": "sha256-ef02d406d74a2422ee850ad4deb4819afe206b798fe272d1e4823277f94db742",
+      "inputs": [
+        "#template",
+        "content/post/second.md"
+      ]
+    },
+    "/page/about/": {
+      "title": "About this site",
+      "layers": [],
+      "kind": "page",
+      "source": "content/page/about.md",
+      "headings": [],
+      "outputPath": "/page/about/index.html",
+      "output": "sha256-66619b38e3561645d3e02ae8f58c9d8261f1b1ffff98e787007e76bc441da3dc",
+      "inputs": [
+        "#template",
+        "content/page/about.md"
+      ]
+    },
+    "/tags/": {
+      "title": "tags",
+      "layers": [],
+      "kind": "taxonomy",
+      "source": null,
+      "headings": [],
+      "outputPath": "/tags/index.html",
+      "output": "sha256-1be680461a4e1cccc6679dfda9e6190109679a0edf33be8e82a923e3666d9eb8",
+      "inputs": [
+        "#template",
+        "content/post/hello.md",
+        "content/post/second.md"
+      ]
+    },
+    "/tags/sandbox/": {
+      "title": "sandbox",
+      "layers": [],
+      "kind": "term",
+      "source": null,
+      "headings": [],
+      "outputPath": "/tags/sandbox/index.html",
+      "output": "sha256-2c6a78bded819a8a8620725c6ae351058279c694c8cdd847520976980d4e3586",
+      "inputs": [
+        "#template",
+        "content/post/hello.md",
+        "content/post/second.md"
+      ]
+    },
+    "/categories/": {
+      "title": "categories",
+      "layers": [],
+      "kind": "taxonomy",
+      "source": null,
+      "headings": [],
+      "outputPath": "/categories/index.html",
+      "output": "sha256-d51ff4a5142997acaf7eb4ebaa9ed94754705486d2cbfa1e20bc0be8e02780df",
+      "inputs": [
+        "#template"
+      ]
+    },
+    "/404.html": {
+      "title": "404 Page not found",
+      "layers": [],
+      "kind": "404",
+      "source": null,
+      "headings": [],
+      "outputPath": "/404.html",
+      "output": "sha256-0ac6e5710a15ddadd8163b6bf8bf81a91fc0c80f92421dccf25054268e906eb5",
+      "inputs": [
+        "#template"
+      ]
+    }
+  },
+  "assets": [
+    "/img/pond.jpg"
+  ],
+  "staticFiles": {
+    "static/img/pond.jpg": "sha256-4860c3a27fef560c491af335e53a588f03631547b8e0f4abf2195d31520083c0",
+    "static/sfc/fluid-demos-colourBox.vue": "sha256-51135ce42f43c13ee2cd42e19e9a2e3542a7d7611793e1fe3ba169f1e112168d"
+  },
+  "widgets": {
+    "fluid.demos.colourBox": {
+      "path": "static/sfc/fluid-demos-colourBox.vue",
+      "inherited": false,
+      "uses": []
+    }
+  },
+  "bases": []
+}

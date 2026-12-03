@@ -18,6 +18,50 @@
 ><link href="../css/syntax.css" rel="stylesheet"
 ><link href="../css/codeblock.css" rel="stylesheet"
 ><link href="../css/beautifulWend.css" rel="stylesheet"
+><style id="fl-style-fluid.demos.colourPicker-0">
+.colour-picker {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+    box-sizing: border-box;
+    height: 100%;
+    font-family: sans-serif;
+}
+
+/* A fixed-size square whose colour follows state.boxColour */
+.colour-picker-box {
+    width: 100%;
+    height: 60px;
+    border: 1px solid #bbb;
+}
+
+.colour-picker-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.colour-picker-button {
+    flex: 1;
+    padding: 8px;
+    font: inherit;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.colour-picker-button:first-child {
+    background-color: #d32f2f;
+}
+
+.colour-picker-button:nth-child(2) {
+    background-color: #388e3c;
+}
+
+.colour-picker-button:nth-child(3) {
+    background-color: #1976d2;
+}
+</style
 ><script fluid-hydrated="provenance" id="fluid-provenance" type="application/fluid-provenance+json">
 {
  "version": 1,
@@ -115,7 +159,8 @@
    "%wend/sfc/wend-stylesheetTag.vue",
    "%beautifulWend/sfc/beautifulWend-tags.vue",
    "%beautifulWend/sfc/beautifulWend-termPanel.vue",
-   "%reviewSite/sfc/shortcodes/wend-shortcode-figure.vue"
+   "%reviewSite/sfc/shortcodes/wend-shortcode-figure.vue",
+   "%wendWidgets/fluid-demos-colourPicker.vue"
   ],
   "pageBoot": "../js/wend-wend/js/pageBoot.js",
   "root": "beautifulWend.site"
@@ -170,7 +215,12 @@
  },
  "widgets": {
   "dir": "static/sfc",
-  "layers": []
+  "layers": [
+   {
+    "layer": "fluid.demos.colourPicker",
+    "src": "../sfc/fluid-demos-colourPicker.vue"
+   }
+  ]
  },
  "images": {
   "dir": "static/img"
@@ -205,6 +255,10 @@
 ></div
 ><div class="post-entry"><div><p>Another post to edit, so that the list of posts has more than one, and so that an edit held on one post can be seen
 from another. Edits not yet committed are kept in your browser, and shown on the page until committed or discarded.</p
+>
+<div class="colour-picker" fluid-potentia="{&quot;$live&quot;:{&quot;/&quot;:{&quot;state&quot;:{&quot;boxColour&quot;:&quot;green&quot;}}}}" fluid-id="colourPicker-1" fluid-layers="fluid.demos.colourPicker"><div style="background-color: green" class="colour-picker-box"></div
+><div class="colour-picker-buttons"><button class="colour-picker-button">Red</button><button class="colour-picker-button">Green</button><button class="colour-picker-button">Blue</button></div
+></div
 >
 <p>Here is a further paragraph.</p
 >

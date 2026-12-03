@@ -15,8 +15,10 @@ npm install
 npm run build
 ```
 
-This writes the site to `docs/`, which GitHub Pages publishes. `.github/workflows/build-site.yml` rebuilds it whenever
-its sources change on `main` - the branch which `wend/editing.json` names, to which the extension commits.
+This writes the site to `docs/`, to be browsed - git ignores it. `.github/workflows/build-site.yml` builds the site
+whenever its sources change on `main` - the branch which `wend/editing.json` names, to which the extension commits - and
+deploys it to GitHub Pages, whose source is "GitHub Actions". It keeps the built site on `gh-pages`, of which it is the
+only writer, and builds against what it built before.
 
 ## Access for review
 

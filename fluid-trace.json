@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "commit": "92ad8bb89ccd5347df8951763ba023e29024009a",
-  "infusion": "6.7.22",
-  "template": "sha256-b409d5c02fd4873541e70c728f60a9fd2310d8ed85cafa5729f929b542cd4726",
+  "commit": "6a77ae3c1861e5e52ad12f29e54524845d777af6",
+  "infusion": "6.9.0",
+  "template": "sha256-efba8a4744555922f7277384091eb333bb9203aaf0e816ff79a1430ea91000d1",
   "sources": {
     "content/_index.md": "sha256-9d4b5108254c3eea62d99bfaf83e272569950371ce71f5eca8aa9bce18726085",
     "content/page/about.md": "sha256-cc85e2ad063efd6d6ad270936122e610628f2a2561e7a08defc927288e241821",
@@ -21,7 +21,7 @@
       "source": "content/_index.md",
       "headings": [],
       "outputPath": "/index.html",
-      "output": "sha256-598d626c3ce2ae2aab30046d81baceef1cfc281d918954cd02aa235a14ae852a",
+      "output": "sha256-dd21bb57b28cb067a318847966365cc36f808fbbdfb9b819b72e020778c261bc",
       "inputs": [
         "#template",
         "content/_index.md",
@@ -38,7 +38,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/post/index.html",
-      "output": "sha256-14063fb974a4c147eca1c863633170739578a69e3d641e3d17416114e8d5749b",
+      "output": "sha256-e2c03b6fee3438028043555dd404b865f66deab3a9748bc0d603ebb2a3a8f79f",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -52,7 +52,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/page/index.html",
-      "output": "sha256-cb104bb76242d9282c02a56f3a308cad3ee7c7352062f96705498f9135d8907a",
+      "output": "sha256-98b83243e432c41d3c58e2bae8698cffd90472ea83b15c25a4f12264035a08c9",
       "inputs": [
         "#template",
         "content/page/about.md"
@@ -76,7 +76,7 @@
         }
       ],
       "outputPath": "/post/hello/index.html",
-      "output": "sha256-6edf39cf8be844829ebede971ee73a7dcbbc8f4d4a63a67caff465dad2149791",
+      "output": "sha256-4bc62ffbe67ee52a50c6d107bdd6438b91263221c7aecc29eb3ab63ef048d888",
       "inputs": [
         "#template",
         "content/post/hello.md"
@@ -91,7 +91,7 @@
       "source": "content/post/second.md",
       "headings": [],
       "outputPath": "/post/second/index.html",
-      "output": "sha256-32ddea2874c5e898f4da60a662b8810d2c0182f174161c848a6e2e0f7c3789c9",
+      "output": "sha256-6e1756ea3eb87a6579084baeee828b74e23813263537bda814854536edb84928",
       "inputs": [
         "#template",
         "content/post/second.md"
@@ -104,7 +104,7 @@
       "source": "content/page/about.md",
       "headings": [],
       "outputPath": "/page/about/index.html",
-      "output": "sha256-93d1f5cae05220623a2a82637ad3f5ec4363984f2edcdef2ae6cd7fb7b75bfbb",
+      "output": "sha256-c7046be8f35b552b8bc910964204e3e664c8b9b14684fec7236380c155ac1353",
       "inputs": [
         "#template",
         "content/page/about.md"
@@ -117,7 +117,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/tags/index.html",
-      "output": "sha256-56039d5e9eb76ad7de7e39f99829b73ef908fa6c53a425aa592754bba91f8f27",
+      "output": "sha256-a9d6e6462717c664e99f93fef5e902a385e517a35f553a06562fc28c2cd6176a",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -133,7 +133,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/tags/sandbox/index.html",
-      "output": "sha256-be293e5cfc8a3ef8127837dd75c1f8dd6605cfde8c737628be3f880f591a1c9a",
+      "output": "sha256-e6b3efae81a6f01820b01e3feaae74b027c7008579d791bff3c21599d85c857a",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -147,7 +147,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/categories/index.html",
-      "output": "sha256-3753694085a48140bec998da2ca21713c94ef945a79b44e16c17a556a050175e",
+      "output": "sha256-b378c5551ff771b26aca1190125d916a2608969e894f39a56b9039fc6dc1ae58",
       "inputs": [
         "#template"
       ]
@@ -159,7 +159,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/404.html",
-      "output": "sha256-dee9d659b9bfda1affe9cf94732a40ce7c58f936354e0b29a4aae806d33a55fa",
+      "output": "sha256-7c5e3f0a7b047b695e00b847c256bbb793cc0487e798be6b5654812b95ee700d",
       "inputs": [
         "#template"
       ]

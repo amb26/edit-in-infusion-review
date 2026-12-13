@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "commit": "6a77ae3c1861e5e52ad12f29e54524845d777af6",
-  "infusion": "6.9.0",
-  "template": "sha256-efba8a4744555922f7277384091eb333bb9203aaf0e816ff79a1430ea91000d1",
+  "commit": "25f1c5d3f5707e0dbaa2cfe9c16c1fe3a593c09e",
+  "infusion": "6.10.0",
+  "template": "sha256-19b68508507aadb6411bd82763a793a44804d1c61376f9e34dd0d1ebdc9c7dc6",
   "sources": {
     "content/_index.md": "sha256-9d4b5108254c3eea62d99bfaf83e272569950371ce71f5eca8aa9bce18726085",
     "content/page/about.md": "sha256-cc85e2ad063efd6d6ad270936122e610628f2a2561e7a08defc927288e241821",
@@ -21,7 +21,7 @@
       "source": "content/_index.md",
       "headings": [],
       "outputPath": "/index.html",
-      "output": "sha256-dd21bb57b28cb067a318847966365cc36f808fbbdfb9b819b72e020778c261bc",
+      "output": "sha256-a201ed2d5caff729557f5c436465cb2fe4a2b7d0413e3d12cedb7536370f013c",
       "inputs": [
         "#template",
         "content/_index.md",
@@ -38,7 +38,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/post/index.html",
-      "output": "sha256-e2c03b6fee3438028043555dd404b865f66deab3a9748bc0d603ebb2a3a8f79f",
+      "output": "sha256-30153fc04c2e273044d4b68c3c625a7cec3fedeef382e74db889a6e3b0908698",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -52,7 +52,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/page/index.html",
-      "output": "sha256-98b83243e432c41d3c58e2bae8698cffd90472ea83b15c25a4f12264035a08c9",
+      "output": "sha256-e4e499e684cfef384e2a24fc42a920a20fce7aa82059c8cd6994678e8b834859",
       "inputs": [
         "#template",
         "content/page/about.md"
@@ -76,7 +76,7 @@
         }
       ],
       "outputPath": "/post/hello/index.html",
-      "output": "sha256-4bc62ffbe67ee52a50c6d107bdd6438b91263221c7aecc29eb3ab63ef048d888",
+      "output": "sha256-f0ecb93c87a93e1026f5614110893bb7b32eb93e9c49226a84bdb1e7be6a5fc0",
       "inputs": [
         "#template",
         "content/post/hello.md"
@@ -91,7 +91,7 @@
       "source": "content/post/second.md",
       "headings": [],
       "outputPath": "/post/second/index.html",
-      "output": "sha256-6e1756ea3eb87a6579084baeee828b74e23813263537bda814854536edb84928",
+      "output": "sha256-c41d6aae79219913337d017ffedb0c8ad6b9be00d655460cda08d5db14084512",
       "inputs": [
         "#template",
         "content/post/second.md"
@@ -104,7 +104,7 @@
       "source": "content/page/about.md",
       "headings": [],
       "outputPath": "/page/about/index.html",
-      "output": "sha256-c7046be8f35b552b8bc910964204e3e664c8b9b14684fec7236380c155ac1353",
+      "output": "sha256-83f9a4d5315aa585fb909f050397b4c9ad0583839349094579a550e2107f4fb0",
       "inputs": [
         "#template",
         "content/page/about.md"
@@ -117,7 +117,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/tags/index.html",
-      "output": "sha256-a9d6e6462717c664e99f93fef5e902a385e517a35f553a06562fc28c2cd6176a",
+      "output": "sha256-260b9d989724a64cb04147d81b3c7624e71f1a255208d65bfc61d5c48e3d402d",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -133,7 +133,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/tags/sandbox/index.html",
-      "output": "sha256-e6b3efae81a6f01820b01e3feaae74b027c7008579d791bff3c21599d85c857a",
+      "output": "sha256-3ca2540ca52811472c8a71a1405cf1a3c0bf7bd547c5b3fd40ddbb1ce7af7aa3",
       "inputs": [
         "#template",
         "content/post/hello.md",
@@ -147,7 +147,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/categories/index.html",
-      "output": "sha256-b378c5551ff771b26aca1190125d916a2608969e894f39a56b9039fc6dc1ae58",
+      "output": "sha256-bffd300aaf28400a572e3c94f385283690eb4a481855976eb2e6db5612618546",
       "inputs": [
         "#template"
       ]
@@ -159,7 +159,7 @@
       "source": null,
       "headings": [],
       "outputPath": "/404.html",
-      "output": "sha256-7c5e3f0a7b047b695e00b847c256bbb793cc0487e798be6b5654812b95ee700d",
+      "output": "sha256-722726d2be6397feae6d197a238632fb00b2717cd9824f65538cf4c15ea48e29",
       "inputs": [
         "#template"
       ]

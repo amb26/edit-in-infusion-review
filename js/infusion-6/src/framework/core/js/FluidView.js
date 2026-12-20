@@ -1101,15 +1101,15 @@ const fluidViewScope = function (fluid) {
     /**
      * Extracts the layer name from a given file path.
      *
-     * This function matches the last segment of the file path (excluding the file extension),
-     * replaces any hyphens (`-`) with dots (`.`), and returns the resulting string.
+     * This function matches the last segment of the file path (excluding the file extension), and decodes it as
+     * `fluid.fileStemToLayerName` does - each `-` becomes `.`, and each `--` becomes `-`.
      *
      * @param {String} path - The file path to extract the layer name from.
-     * @return {String} The extracted layer name with hyphens replaced by dots, or an empty string if no match is found.
+     * @return {String} The extracted layer name, or an empty string if no match is found.
      */
     fluid.pathToLayerName = function (path) {
         const match = path.match(/\/([^/]+)\.[^/.]+$/);
-        return match ? match[1].replace(/-/g, ".") : "";
+        return match ? fluid.fileStemToLayerName(match[1]) : "";
     };
 
     /**
@@ -4287,7 +4287,7 @@ const fluidViewScope = function (fluid) {
             element.nodeValue = vnode.text;
         }
         // A text node whose text interpolates values, e.g. "@{author.name}", is marked, so that an editor of what renders
-        // it can tell it from text written literally in the template - see fluid.staticEditing's in-place framing
+        // it can tell it from text written literally in the template - see fluid.staticEditor's in-place framing
         // Its text as the template writes it, references and all, is recorded with it, and the range of the template's
         // text it was parsed from, so that the editor may find where in the template it is rendered from. The range
         // indexes the text the template was parsed from - for an SFC's <template>, the whole SFC - as it then stood
